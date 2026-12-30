@@ -20,9 +20,16 @@ AnyKey Recorder saves how you do a task on your computer: the pictures of the sc
 3. Allow each permission it asks for in System Settings.
 4. In VoiceOver Utility, turn on the caption panel, and keep the whole panel on the screen. What VoiceOver says is read from it.
 
+## Send a recording
+
+1. Select it in the list of recordings and choose the Prepare to send button. It makes one zip file and copies its location.
+2. Attach that file to an email. Where you choose the file, paste its location.
+3. Most recordings are too big for an ordinary attachment. Gmail turns them into a Google Drive link, and Mail on a Mac can send them with Mail Drop. Otherwise, upload the file to Google Drive or Dropbox and send the link.
+
 ## Known issues
 
 - Speech is saved from NVDA and VoiceOver only, not JAWS.
 - On a Mac, only the words that fit in the caption panel are saved.
 - The version for Macs with an Intel chip has not been tried on a real one.
+- On a Mac, VoiceOver cannot say when recording is paused or resumed, so the Mac's own voice does.
 - Some controls in Spotify have no name in the recording.
