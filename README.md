@@ -21,11 +21,11 @@ AnyKey Recorder saves how you do a task on your computer: the pictures of the sc
 4. For screen recording, macOS also shows a message of its own. The keyboard and VoiceOver do not move to it, and you can ignore it. After you turn the switch on, macOS may offer to quit and reopen the recorder; choose that.
 5. In VoiceOver Utility, choose Visuals, then Panels and Menus, and turn on Show caption panel. Keep the whole panel on the screen. What VoiceOver says is read from it.
 
-## Send a recording
+## Send your recordings
 
-1. Select it in the list of recordings and choose the Prepare zip button. It makes one zip file. On Windows it copies the folder's location, and on a Mac the file's name.
+1. Choose the Prepare zip of all recordings button, above the list of recordings. It makes one zip file with every recording in the list, so first delete any recording that you don't want to send. On Windows it copies the folder's location, and on a Mac the file's name.
 2. Attach that file to an email. Where you choose the file, paste what was copied to find it.
-3. Most recordings are too big for an ordinary attachment. Gmail turns them into a Google Drive link, and Mail on a Mac can send them with Mail Drop. Otherwise, upload the file to Google Drive or Dropbox and send the link.
+3. Most zip files are too big for an ordinary attachment. Gmail turns them into a Google Drive link, and Mail on a Mac can send them with Mail Drop. Otherwise, upload the file to Google Drive or Dropbox and send the link.
 
 ## Known issues
 
