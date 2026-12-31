@@ -17,8 +17,9 @@ AnyKey Recorder saves how you do a task on your computer: the pictures of the sc
    ```
 
 2. Open Terminal, paste the line and press Return. The recorder opens when it is installed.
-3. Allow each permission it asks for in System Settings.
-4. In VoiceOver Utility, turn on the caption panel, and keep the whole panel on the screen. What VoiceOver says is read from it.
+3. The recorder needs two permissions, Accessibility and Screen & System Audio Recording. Before each one, its own window has an Open System Settings button. Choose it, then turn on AnyKey Recorder in the list. The recorder notices when the permission is on.
+4. For screen recording, macOS also shows a message of its own. The keyboard and VoiceOver do not move to it, and you can ignore it. After you turn the switch on, macOS may offer to quit and reopen the recorder; choose that.
+5. In VoiceOver Utility, choose Visuals, then Panels and Menus, and turn on Show caption panel. Keep the whole panel on the screen. What VoiceOver says is read from it.
 
 ## Send a recording
 
