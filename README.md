@@ -23,8 +23,8 @@ AnyKey Recorder saves how you do a task on your computer: the pictures of the sc
 
 ## Send a recording
 
-1. Select it in the list of recordings and choose the Prepare to send button. It makes one zip file and copies its location.
-2. Attach that file to an email. Where you choose the file, paste its location.
+1. Select it in the list of recordings and choose the Prepare zip button. It makes one zip file. On Windows it copies the folder's location, and on a Mac the file's name.
+2. Attach that file to an email. Where you choose the file, paste what was copied to find it.
 3. Most recordings are too big for an ordinary attachment. Gmail turns them into a Google Drive link, and Mail on a Mac can send them with Mail Drop. Otherwise, upload the file to Google Drive or Dropbox and send the link.
 
 ## Known issues
